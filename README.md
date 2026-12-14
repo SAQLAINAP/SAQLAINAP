@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/sections/toolbox.svg" width="100%" alt="Toolbox: languages: py, ts, js, go, java, cpp, c, bash · ai / ml: pytorch, tensorflow, sklearn, OPENAI, ANTHROPIC, GEMINI, GROQ, N8N, CHROMADB · frontend: react, nextjs, vue, tailwind, html, css · backend: nodejs, express, fastapi, flask, graphql, postman · cloud & devops: aws, docker, kubernetes, githubactions, jenkins, grafana, prometheus, linux, git, vercel · data: postgres, mongodb, redis, supabase, firebase, sqlite, mysql · design & iot: figma, ps, arduino" />
+  <img src="assets/sections/toolbox.svg" width="100%" alt="Toolbox: languages: py, js, cpp, c, bash · ai / ml: pytorch, tensorflow, sklearn, GROQ, N8N, CHROMADB · llm apis: OPENAI, ANTHROPIC, GEMINI · frontend: react, nextjs, vue, tailwind, html, css · backend: nodejs, express, fastapi, flask, graphql, postman · cloud & devops: aws, docker, kubernetes, githubactions, jenkins, grafana, prometheus, linux, git, vercel · data: postgres, mongodb, redis, supabase, firebase, sqlite, mysql · design & iot: figma, ps, arduino" />
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/pulse.svg" width="100%" alt="GitHub pulse: public repos, stars, followers, contributions, streak and top languages (refreshed daily)" />
+  <img src="assets/pulse.svg" width="100%" alt="GitHub pulse: public repos, stars, followers, contributions, contribution heatmap and top languages (refreshed daily)" />
 </p>
 
 <p align="center">

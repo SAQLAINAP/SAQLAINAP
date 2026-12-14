@@ -70,8 +70,9 @@ export const ALSO = [
 export const ALL_REPOS = 'https://github.com/SAQLAINAP?tab=repositories';
 
 export const TOOLBOX = [
-  ['LANGUAGES', ['py', 'ts', 'js', 'go', 'java', 'cpp', 'c', 'bash']],
-  ['AI / ML', ['pytorch', 'tensorflow', 'sklearn'], ['OPENAI', 'ANTHROPIC', 'GEMINI', 'GROQ', 'N8N', 'CHROMADB']],
+  ['LANGUAGES', ['py', 'js', 'cpp', 'c', 'bash']],
+  ['AI / ML', ['pytorch', 'tensorflow', 'sklearn'], ['GROQ', 'N8N', 'CHROMADB']],
+  ['LLM APIS', [], ['OPENAI', 'ANTHROPIC', 'GEMINI']],
   ['FRONTEND', ['react', 'nextjs', 'vue', 'tailwind', 'html', 'css']],
   ['BACKEND', ['nodejs', 'express', 'fastapi', 'flask', 'graphql', 'postman']],
   ['CLOUD & DEVOPS', ['aws', 'docker', 'kubernetes', 'githubactions', 'jenkins', 'grafana', 'prometheus', 'linux', 'git', 'vercel']],
