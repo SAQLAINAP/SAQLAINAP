@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://saqlainap.github.io/me/"><img src="assets/header.svg" width="100%" alt="Saqlain Ahmed P: Forward Deployed Engineer @ Plivo" /></a>
+  <a href="https://saqlainap.github.io/me/"><img src="assets/header.svg" width="100%" alt="Saqlain Ahmed P: Forward Deployed Engineer @ Lyzr AI" /></a>
 </p>
 
 <p align="center">
@@ -11,22 +11,22 @@
 </p>
 
 <p align="center">
-  <img src="assets/sections/whoami.svg" width="100%" alt="whoami: Forward Deployed Engineer at Plivo · B.E. AI & ML, DSCE (2022–26), CGPA 9.25 · 8 hackathon wins · open to collaborations" />
+  <img src="assets/sections/whoami.svg" width="100%" alt="whoami: Forward Deployed Engineer at Lyzr AI · B.E. AI & ML, DSCE (2022–26), CGPA 9.25 · 8 hackathon wins · open to collaborations" />
 </p>
 
 <p align="center">
-  <img src="assets/sections/experience.svg" width="100%" alt="Now & before: Forward Deployed Engineer at Plivo (Feb 2026 – now); Product Dev & Engineering Intern at Kroolo AI (Jul – Nov 2025); Prompt Engineering Intern at GetCreatr AI (May – Jul 2025)" />
+  <img src="assets/sections/experience.svg" width="100%" alt="Now & before: Forward Deployed Engineer at Lyzr AI (Oct 2026 – now); Forward Deployed Engineer at Plivo (Feb – Oct 2026); Product Dev & Engineering Intern at Kroolo AI (Jul – Nov 2025); Prompt Engineering Intern at GetCreatr AI (May – Jul 2025)" />
 </p>
 
 <p align="center">
   <img src="assets/sections/builds.svg" width="100%" alt="Featured builds" />
+  <a href="https://github.com/SAQLAINAP/namma-events"><img src="assets/cards/namma-events.svg" width="49%" alt="Namma Events: Every upcoming tech event in Bengaluru, by domain and registration platform. Web app + Android APK." /></a>
   <a href="https://github.com/SAQLAINAP/CodeCity"><img src="assets/cards/codecity.svg" width="49%" alt="CodeCity: A visual trust layer for AI coding agents: every file is a building, every agent action a visible event." /></a>
   <a href="https://github.com/SAQLAINAP/GitClaw-Agent"><img src="assets/cards/gitclaw-agent.svg" width="49%" alt="GitClaw: AI PR reviewer that runs like production software: OTel traces, drift detection, signed audit log, 5-LLM fallback." /></a>
   <a href="https://github.com/SAQLAINAP/FounderMap"><img src="assets/cards/foundermap.svg" width="49%" alt="FounderMap: Free global index of accelerators, grants and fellowships. Scraped every 72h, LLM-classified, zero infra cost." /></a>
   <a href="https://github.com/SAQLAINAP/resume-forge"><img src="assets/cards/resume-forge.svg" width="49%" alt="Resume-Forge: Offline, ATS-safe résumé builder: 32 formats, PDF / Word / LaTeX export, PWA + Android. No backend at all." /></a>
   <a href="https://github.com/SAQLAINAP/Intent-Driven-Degradation-Contract"><img src="assets/cards/iddc.svg" width="49%" alt="IDDC: Write a degradation.yaml, compile it, and the runtime enforces it: replicas, flags and queues shift on signals." /></a>
-  <a href="https://github.com/SAQLAINAP/Poligap"><img src="assets/cards/poligap.svg" width="49%" alt="PoliGap: AI contract and compliance analysis that finds risks, gaps and deviations in minutes, with every clause cited." /></a>
-  <a href="https://github.com/SAQLAINAP?tab=repositories"><img src="assets/sections/also.svg" width="100%" alt="Also shipped: Pishani, SafeClick, Architectural AI, NewsPod, Speech Spam Detector, DevGuardian — all repos" /></a>
+  <a href="https://github.com/SAQLAINAP?tab=repositories"><img src="assets/sections/also.svg" width="100%" alt="Also shipped: PoliGap, Pishani, SafeClick, Architectural AI, NewsPod, Speech Spam Detector, DevGuardian — all repos" /></a>
 </p>
 
 <p align="center">

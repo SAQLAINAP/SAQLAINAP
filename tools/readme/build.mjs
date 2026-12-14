@@ -49,7 +49,7 @@ function whoami() {
   s += on.svg;
   s += `<g transform="translate(${ax + 20} ${ay + as + 92}) rotate(-3)">` + chip('OPEN TO COLLABS', 0, 0, { size: 15, bg: C.yellow, fg: C.ink, shadow: C.cream, off: 6 }).svg + '</g>';
   s += sparkle(ax + as - 6, ay + 4, 26, C.yellow);
-  return svg(W, H, s, { title: 'whoami: Saqlain Ahmed P, Forward Deployed Engineer at Plivo, B.E. AI & ML at DSCE with CGPA 9.25, 8 hackathon wins, open to collaborations' });
+  return svg(W, H, s, { title: 'whoami: Saqlain Ahmed P, Forward Deployed Engineer at Lyzr AI, B.E. AI & ML at DSCE with CGPA 9.25, 8 hackathon wins, open to collaborations' });
 }
 
 // ---- 02 experience --------------------------------------------------------------

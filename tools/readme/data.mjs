@@ -3,7 +3,7 @@ import { C } from './lib.mjs';
 
 export const ABOUT = [
   ['name', 'Saqlain Ahmed P'],
-  ['role', 'Forward Deployed Engineer @ Plivo'],
+  ['role', 'Forward Deployed Engineer @ Lyzr AI'],
   ['education', 'B.E. AI & ML — DSCE Bangalore (2022–26)'],
   ['cgpa', '9.25 / 10'],
   ['focus', ['voice-ai', 'rag', 'agentic-systems', 'full-stack']],
@@ -16,7 +16,12 @@ export const ABOUT = [
 
 export const ROLES = [
   {
-    now: true, company: 'PLIVO', role: 'FORWARD DEPLOYED ENGINEER', period: 'FEB 2026 — NOW',
+    now: true, company: 'LYZR AI', role: 'FORWARD DEPLOYED ENGINEER', period: 'OCT 2026 — NOW',
+    points: ['Taking Lyzr AI agents to production for customers', 'Joined through the Lyzr × HackerRank FDE hiring drive', 'Speaker · Lyzr × HackerRank FDE webinar'],
+    chips: ['AGENTS IN PRODUCTION', 'FDE HIRING DRIVE'],
+  },
+  {
+    year: '2026', company: 'PLIVO', role: 'FORWARD DEPLOYED ENGINEER', period: 'FEB — OCT 2026',
     points: ['AI IVR platform + agentic query-resolution chatbot', 'Internal RAG knowledge system with n8n automations', 'Benchmarked 8 voice AI vendors on real PSTN calls'],
     chips: ['+25% EDA EFFICIENCY', '8 VENDORS BENCHMARKED'],
   },
@@ -33,6 +38,9 @@ export const ROLES = [
 ];
 
 export const PROJECTS = [
+  { id: 'namma-events', name: 'Namma Events', shadow: C.green, live: true, url: 'https://github.com/SAQLAINAP/namma-events',
+    desc: 'Every upcoming tech event in Bengaluru, by domain and registration platform. Web app + Android APK.',
+    stack: ['HTML', 'PYTHON', 'GITHUB PAGES'] },
   { id: 'codecity', name: 'CodeCity', shadow: C.cyan, url: 'https://github.com/SAQLAINAP/CodeCity',
     desc: 'A visual trust layer for AI coding agents: every file is a building, every agent action a visible event.',
     stack: ['JAVASCRIPT', 'CANVAS', 'CLAUDE CODE HOOKS'] },
@@ -48,12 +56,9 @@ export const PROJECTS = [
   { id: 'iddc', name: 'IDDC', shadow: C.green, url: 'https://github.com/SAQLAINAP/Intent-Driven-Degradation-Contract',
     desc: 'Write a degradation.yaml, compile it, and the runtime enforces it: replicas, flags and queues shift on signals.',
     stack: ['GO', 'KUBERNETES', 'PROMETHEUS'] },
-  { id: 'poligap', name: 'PoliGap', shadow: C.violet, url: 'https://github.com/SAQLAINAP/Poligap',
-    desc: 'AI contract and compliance analysis that finds risks, gaps and deviations in minutes, with every clause cited.',
-    stack: ['FASTAPI', 'NEXT.JS', 'PORTKEY'] },
 ];
 
-export const ALSO = ['Pishani', 'SafeClick', 'Architectural AI', 'NewsPod', 'Speech Spam Detector', 'DevGuardian'];
+export const ALSO = ['PoliGap', 'Pishani', 'SafeClick', 'Architectural AI', 'NewsPod', 'Speech Spam Detector', 'DevGuardian'];
 
 export const TOOLBOX = [
   ['LANGUAGES', ['py', 'ts', 'js', 'go', 'java', 'cpp', 'c', 'bash']],
