@@ -104,17 +104,42 @@ function projectCard(p, i) {
   return svg(w, h, s, { title: `${p.name}: ${p.desc}` });
 }
 
+// "Also shipped" is cut into slices, one per link, because a link inside an SVG
+// <img> is not clickable on GitHub. Each slice is the same panel cropped with its
+// viewBox, so the grid lines up; README.md places them side by side.
 function alsoShipped() {
-  const h = 90;
-  let s = canvas(W, h);
-  s += text('ALSO SHIPPED', 40, 54, { size: 15, fill: C.yellow, ls: 2 });
-  let x = 40 + measure('ALSO SHIPPED', { size: 15, ls: 2 }) + 22;
-  D.ALSO.forEach((n, i) => {
-    s += text(n, x, 54, { size: 15, fill: C.cream }); x += measure(n, { size: 15 });
-    if (i < D.ALSO.length - 1) { s += text(' · ', x, 54, { size: 15, fill: C.grey }); x += measure(' · ', { size: 15 }); }
+  const h = 90, y = 54, pad = 40;
+  const btnLabel = 'ALL REPOS ↗', btnOpts = { size: 13, ls: 1 };
+  const btnW = measure(btnLabel, btnOpts) + 24;
+  const labelW = measure('ALSO SHIPPED', { size: 15, ls: 2 }) + 22;
+  const sepW = (size) => measure(' · ', { size });
+  // Shrink the names until the row fits next to the button with a 24px gap.
+  let size = 15;
+  const rowW = (sz) => D.ALSO.reduce((w, a, i) => w + measure(a.name, { size: sz }) + (i < D.ALSO.length - 1 ? sepW(sz) : 0), 0);
+  while (pad + labelW + rowW(size) + 24 + btnW + pad > W && size > 11) size -= 0.5;
+
+  const slices = [];
+  let x = pad + labelW;
+  slices.push({ id: 'label', x0: 0, x1: x, body: text('ALSO SHIPPED', pad, y, { size: 15, fill: C.yellow, ls: 2 }) });
+  D.ALSO.forEach((a, i) => {
+    const nameW = measure(a.name, { size });
+    const last = i === D.ALSO.length - 1;
+    let body = text(a.name, x, y, { size, fill: C.cream });
+    let x1 = x + nameW;
+    if (!last) { body += text(' · ', x1, y, { size, fill: C.grey }); x1 += sepW(size); }
+    slices.push({ id: a.id, name: a.name, url: a.url, x0: x, x1, body });
+    x = x1;
   });
-  s += chip('ALL REPOS ↗', W - 40 - measure('ALL REPOS ↗', { size: 13, ls: 1 }) - 24, 28, { size: 13, bg: C.lime, fg: C.ink, h: 30 }).svg;
-  return svg(W, h, s, { title: 'Also shipped: ' + D.ALSO.join(', ') });
+  const bx = W - pad - btnW;
+  slices.push({ id: 'all', name: 'All repos', url: D.ALL_REPOS, x0: x, x1: W, body: chip(btnLabel, bx, 28, { ...btnOpts, bg: C.lime, fg: C.ink, h: 30 }).svg });
+
+  return slices.map((sl) => {
+    const w = Math.round((sl.x1 - sl.x0) * 10) / 10;
+    const title = sl.id === 'label' ? 'Also shipped' : sl.name;
+    const s = svg(W, h, canvas(W, h) + sl.body, { title })
+      .replace(`viewBox="0 0 ${W} ${h}" width="${W}"`, `viewBox="${Math.round(sl.x0 * 10) / 10} 0 ${w} ${h}" width="${w}"`);
+    return { ...sl, w, svg: s };
+  });
 }
 
 // ---- 04 toolbox -------------------------------------------------------------------
@@ -239,7 +264,15 @@ write('sections/whoami.svg', whoami());
 write('sections/experience.svg', experience());
 write('sections/builds.svg', strip('03', 'FEATURED BUILDS', '// 6 of 65 public repos'));
 D.PROJECTS.forEach((p, i) => write(`cards/${p.id}.svg`, projectCard(p, i)));
-write('sections/also.svg', alsoShipped());
+const also = alsoShipped();
+also.forEach((sl) => write(`also/${sl.id}.svg`, sl.svg));
+// Print the README row: percentages of the 1200px panel, no whitespace between
+// links so the slices sit flush.
+const pct = (w) => Math.floor((w / W) * 100 * 1000) / 1000 + '%';
+console.log('\nREADME row for Also shipped:\n' + also.map((sl) => {
+  const img = `<img src="assets/also/${sl.id}.svg" width="${pct(sl.w)}" alt="${sl.id === 'label' ? 'Also shipped:' : sl.name}" />`;
+  return sl.url ? `<a href="${sl.url}">${img}</a>` : img;
+}).join(''));
 write('sections/toolbox.svg', toolbox());
 write('sections/wins.svg', wins());
 write('sections/certs.svg', strip('06', 'CERTIFIED', '// click a card to verify'));

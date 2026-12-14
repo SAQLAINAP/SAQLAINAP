@@ -58,7 +58,16 @@ export const PROJECTS = [
     stack: ['GO', 'KUBERNETES', 'PROMETHEUS'] },
 ];
 
-export const ALSO = ['PoliGap', 'Pishani', 'SafeClick', 'Architectural AI', 'NewsPod', 'Speech Spam Detector', 'DevGuardian'];
+export const ALSO = [
+  { id: 'poligap', name: 'PoliGap', url: 'https://github.com/SAQLAINAP/Poligap' },
+  { id: 'pishani', name: 'Pishani', url: 'https://github.com/SAQLAINAP/pishani' },
+  { id: 'safeclick', name: 'SafeClick', url: 'https://github.com/SAQLAINAP/SafeClick' },
+  { id: 'architectural-ai', name: 'Architectural AI', url: 'https://github.com/SAQLAINAP/Architectural-AI-Gemini' },
+  { id: 'newspod', name: 'NewsPod', url: 'https://github.com/SAQLAINAP/NewsPod' },
+  { id: 'speech-spam', name: 'Speech Spam Detector', url: 'https://github.com/SAQLAINAP/Real-Time-Speech-Spam-Detection-System' },
+  { id: 'devguardian', name: 'DevGuardian', url: 'https://github.com/SAQLAINAP/DevGuardian' },
+];
+export const ALL_REPOS = 'https://github.com/SAQLAINAP?tab=repositories';
 
 export const TOOLBOX = [
   ['LANGUAGES', ['py', 'ts', 'js', 'go', 'java', 'cpp', 'c', 'bash']],
