@@ -115,7 +115,7 @@ export const LINKS = [
   { id: 'linkedin', label: 'LINKEDIN', icon: 'linkedin', url: 'https://www.linkedin.com/in/saqlain-ahmed-p-sap' },
   { id: 'x', label: 'X', icon: 'x', url: 'https://x.com/saqlainahmed302' },
   { id: 'email', label: 'EMAIL', icon: 'gmail', url: 'mailto:302saqlainahmed@gmail.com' },
-  { id: 'resume', label: 'RESUME', icon: 'resume', fill: C.yellow, shadow: C.lime, url: 'https://saqlainap.github.io/me/Saqlain-resume-25.pdf' },
+  { id: 'resume', label: 'RESUME', icon: 'resume', fill: C.yellow, shadow: C.lime, url: 'https://saqlainap.github.io/me/Saqlain-resume-26.pdf' },
 ];
 
 export const SOCIALS = [

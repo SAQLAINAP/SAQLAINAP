@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/saqlain-ahmed-p-sap"><img src="assets/buttons/linkedin.svg" alt="LINKEDIN" /></a>
   <a href="https://x.com/saqlainahmed302"><img src="assets/buttons/x.svg" alt="X" /></a>
   <a href="mailto:302saqlainahmed@gmail.com"><img src="assets/buttons/email.svg" alt="EMAIL" /></a>
-  <a href="https://saqlainap.github.io/me/Saqlain-resume-25.pdf"><img src="assets/buttons/resume.svg" alt="RESUME" /></a>
+  <a href="https://saqlainap.github.io/me/Saqlain-resume-26.pdf"><img src="assets/buttons/resume.svg" alt="RESUME" /></a>
 </p>
 
 <p align="center">
