@@ -50,6 +50,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/year-2026.svg" width="100%" alt="2026 in code: 819 contributions across three GitHub accounts, @SAQLAINAP (personal, 336), @saqlainplivo (Plivo, 239) and @saqlainlyzr (Lyzr AI, 244); 115 active days, busiest day 11 Dec with 49, longest streak 12 days. Heatmap coloured by account." />
+</p>
+
+<p align="center">
   <img src="assets/sections/elsewhere.svg" width="100%" alt="Elsewhere" />
 </p>
 
