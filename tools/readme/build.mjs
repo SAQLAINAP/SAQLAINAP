@@ -277,7 +277,7 @@ write('sections/toolbox.svg', toolbox());
 write('sections/wins.svg', wins());
 write('sections/certs.svg', strip('06', 'CERTIFIED', '// click a card to verify'));
 D.CERTS.forEach((c, i) => write(`certs/${c.id}.svg`, cert(c, i)));
-write('sections/elsewhere.svg', strip('09', 'ELSEWHERE', '// say hi'));
+write('sections/elsewhere.svg', strip('08', 'ELSEWHERE', '// say hi'));
 D.LINKS.forEach((b) => write(`buttons/${b.id}.svg`, button(b)));
 D.SOCIALS.forEach((b) => write(`buttons/${b.id}.svg`, button(b, { small: true })));
 write('sections/footer.svg', footer());
